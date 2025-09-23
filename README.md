@@ -1,1 +1,1 @@
-Link : https://menumakananqris.netlify.app/
+Link : https://menumakanqrcode.netlify.app/
